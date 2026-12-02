@@ -1,4 +1,4 @@
 def bonjour(nom):
-    print("Bienvenue Mr" + nom);
+    print("Bienvenue Mr " + nom);
 
 bonjour("Jean Ouedraogo")
